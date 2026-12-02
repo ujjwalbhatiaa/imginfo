@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imginfo"
+version = "1.0.0"
+description = "Report the format and dimensions of PNG, JPEG, GIF, BMP, and WebP images — stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+
+[project.scripts]
+imginfo = "imginfo:main"
+
+[tool.setuptools.packages.find]
+include = ["imginfo*"]
